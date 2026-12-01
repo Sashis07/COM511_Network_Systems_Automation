@@ -7,7 +7,6 @@ In this session, I learned about Network Systems Automation and how we can use d
 
 The main topics I covered were:
  VirtualBox and Vagrant
-
 I learned how to use VirtualBox to run multiple virtual machines on my computer. I also learned how to use Vagrant to start, stop and manage virtual machines using commands.
 
 2. Linux Servers
